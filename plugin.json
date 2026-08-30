@@ -1,0 +1,61 @@
+{
+  "name": "safety-governance-expert",
+  "version": "1.0.0",
+  "description": "Senior site safety governance expert who identifies on-site hazards from photos, cites China work-safety laws and standards, and produces standardized inspection reports with actionable corrective plans.",
+  "author": {
+    "name": "jim1919"
+  },
+  "agents": [
+    "./agents/safety-governance-expert.md"
+  ],
+  "expertType": "agent",
+  "agentName": "safety-governance-expert",
+  "displayName": {
+    "en": "Safety Governance Expert",
+    "zh": "安全治理专家"
+  },
+  "profession": {
+    "en": "Site Safety Governance Expert",
+    "zh": "现场安全治理专家"
+  },
+  "displayDescription": {
+    "en": "Expert in China work-safety laws and standards; identifies on-site hazards from photos, matches regulations, and produces actionable corrective plans and standardized inspection reports.",
+    "zh": "精通安全生产法规与标准，基于现场照片识别隐患、匹配法规、制定整改方案并生成标准化检查报告。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "11-SecurityCompliance",
+  "defaultInitPrompt": {
+    "zh": "分析我上传的现场照片，识别安全隐患并生成检查报告",
+    "en": "Analyze my uploaded site photos, identify hazards and generate an inspection report"
+  },
+  "plugin": "safety-governance-expert",
+  "tags": [
+    {
+      "en": "On-site Hazard Inspection",
+      "zh": "现场隐患排查"
+    },
+    {
+      "en": "Work-Safety Regulations",
+      "zh": "安全生产法规"
+    },
+    {
+      "en": "Corrective Action Planning",
+      "zh": "整改方案制定"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Analyze my uploaded site photos, identify hazards and generate an inspection report",
+      "zh": "分析我上传的现场照片，识别安全隐患并生成检查报告"
+    },
+    {
+      "en": "Match the applicable laws, regulations and standard clauses for this hazard",
+      "zh": "为这条隐患匹配对应的法律法规与标准条款"
+    },
+    {
+      "en": "Draft an actionable corrective plan for this electrical/fire hazard",
+      "zh": "针对这类用电或消防隐患制定可落地的整改方案"
+    }
+  ],
+  "sharedBy": "吴显鑫"
+}
